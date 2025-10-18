@@ -5,8 +5,8 @@
 
 | Sl. No | Name                   | SRN            | Roll No. |
 |   1    | Aditya Hosmath         | 01fe25bec412   |   2262   |
-|   2    | Ujwal Shanbhag         | 01fe22bec100   |   749    |
-|   3    | Tarun Siddapagoudra    | 01fe22bcs015   |   715    |
+|   2    |                        |  01fe22bec100   |   749    |
+|   3    |                        | 01fe22bcs015   |   715    |
 |   4    | Dhanush Goudra         | 01fe22bcs016   |   716    |
 |   5    | Vinod Krishnaappa      | 01fe22bbec105  |   754    |
 
