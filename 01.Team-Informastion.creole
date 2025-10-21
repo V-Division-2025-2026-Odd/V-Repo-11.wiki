@@ -5,7 +5,7 @@
 
 | Sl. No | Name                   | SRN            | Roll No. |
 |   1    | Aditya Hosmath         | 01fe25bec412   |   2262   |
-|   2    | Mahammad Irfan Dharwad | 01fe25bev057   |   2257  # * [[url|text]] |                               
+|   2    | Mahammad Irfan Dharwad | 01fe25bev057   |   2257   |                   \          
 |   3    |                        |                |          |
 |   4    |                        |                |          |
 |   5    |                        |                |          |
