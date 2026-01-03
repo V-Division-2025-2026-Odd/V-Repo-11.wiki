@@ -4,9 +4,9 @@
 
 
 | Sl. No | Name                   | SRN            | Roll No. |
-|   1    | Aditya Hosmath         | 01fe25bec412   |   2262   |
-|   2    | Mahammad Irfan Dharwad | 01fe25bev057   |   2257   |                           
-|   3    |   Aishwarya v Hangaragi                     |  01fe25bec345              |     2261     |
-|   4    |                        |                |          |
-|   5    |                        |                |          |
-|   6    |                        |                |          | 
+|   1    | Aditya Hosmath         | 01fe25bec412   |  2262    |
+|   2    | Mahammad Irfan Dharwad | 01fe25bev057   |  2257    |                           
+|   3    | Aishwarya v Hangaragi  | 01fe25bec345   |  2261    |
+|   4    | Riya Odugoudar         | 01fe25bev008   |  2208    |
+|   5    | Varsha Javali          | 01fe25bev056   |  2256    |
+|   6    | Rehan Aparaj           | 01fe25bev053   |  2253    | 
